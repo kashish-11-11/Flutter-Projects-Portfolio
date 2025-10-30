@@ -1,0 +1,52 @@
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(FlutterApp());
+}
+
+class FlutterApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: "flutterApp",
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+      ),
+      home: Homepg(),
+    );
+  }
+}
+
+class Homepg extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    var arrNames = ["Kashish", "Ramesh", "Rahul", "Jay"];
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text("Homepage"),
+      ),
+      body:
+Center(
+  child: CircleAvatar(
+    radius: 200,
+    child: CircleAvatar(
+
+      radius: 100,
+
+
+     backgroundImage: AssetImage("assets/images/personprofile.jpg" ),
+
+       child: Container(
+         margin: EdgeInsets.only(top: 180),
+           child: Text("Rahul" , style: TextStyle(fontSize: 20 , fontWeight: FontWeight.bold ) )),
+     ),
+  ),
+  ),
+
+
+    );
+
+  }
+}
